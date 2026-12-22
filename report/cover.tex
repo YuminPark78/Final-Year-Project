@@ -1,20 +1,47 @@
 \makeatletter
 \begin{titlepage}
-\begin{center}
+\thispagestyle{empty}
+\centering
+\begin{spacing}{1.15}
+\setlength{\parskip}{0.5em}
 
-\uppercase{\textbf{\large{Nanyang Technological University}}}
-\\[7cm]
+\vspace*{0.3cm}
+\includegraphics[width=0.40\textwidth]{fig/ntu_logo.png}
 
-\uppercase{\textbf{\large{\@title}}}
+\vspace{1.4cm}
+{\Large\scshape Nanyang Technological University\par}
+{\large College of Computing and Data Science\par}
 
 \vfill
-\@author
-\\[3cm]
+\rule{\textwidth}{0.6pt}\par
+\vspace{0.25cm}
+{\large\bfseries \fypcode\par}
+\vspace{0.15cm}
+{\Huge\bfseries \@title\par}
+\vspace{0.25cm}
+\rule{\textwidth}{0.6pt}\par
 
-College of Computing and Data Science
+\vfill
+\begin{minipage}[t]{0.46\textwidth}
+    \raggedright
+    \textbf{Author:}\\
+    \@author\\
+    Matric: \matricnumber
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.46\textwidth}
+    \raggedleft
+    \textbf{Supervisor:}\\
+    \supervisorname
 
-\@date
+    \vspace{0.5cm}
+    \textbf{Examiner:}\\
+    \examinername
+\end{minipage}
 
-\end{center}
+\vfill
+{\large Academic Year \academicyear\par}
+\vspace*{0.3cm}
+\end{spacing}
 \end{titlepage}
 \makeatother

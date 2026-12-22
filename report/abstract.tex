@@ -1,5 +1,11 @@
 \chapter*{Abstract}
 \addcontentsline{toc}{chapter}{Abstract}
 
-% Concisely summarize the research problem, objectives, methodology,
-% principal findings and contributions once the study is complete.
+Statistical conclusions can be sensitive to a small subset of observations, even when the fitted model appears adequate on the full dataset. This project investigates the sensitivity and robustness of Bayesian inference to data contamination and the removal of observations, with particular emphasis on the Approximate Maximum Influence Perturbation (AMIP), a first-order approach to identifying influential subsets of data.
+
+As a preliminary study, ordinary least squares (OLS) and fixed-scale Huber regression are compared on synthetic datasets containing extreme responses at ordinary and high-leverage covariate values. AMIP is applied to the OLS slope estimate, and its predicted changes under targeted observation deletion are evaluated against exact refits. Initial results indicate that Huber regression is more resistant to extreme responses at ordinary covariate values, but both estimators remain vulnerable to high-leverage contamination. AMIP successfully identifies influential observations in the experiments, although its first-order approximation can substantially underestimate the resulting change in the slope estimate, particularly when high-leverage observations are removed.
+
+The subsequent stages of this project will extend the sensitivity analysis to posterior summaries in Bayesian location and regression models, comparing standard Gaussian, tempered Gaussian and Student-$t$ approaches. Through these experiments, the project aims to characterize when small changes to the observed data can alter inferential conclusions, assess the accuracy and limitations of AMIP, and examine how different modelling choices can improve robustness.
+
+% Working abstract: update the Bayesian findings and overall conclusions
+% after completing the remaining experiments.

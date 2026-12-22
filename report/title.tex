@@ -1,27 +1,42 @@
 \makeatletter
 \begin{titlepage}
-\begin{center}
+\thispagestyle{empty}
+\centering
+\begin{spacing}{1.15}
+\setlength{\parskip}{0.5em}
 
-\uppercase{\textbf{\large{Nanyang Technological University}}}
-\\[6cm]
+\vspace*{0.3cm}
+\includegraphics[width=0.32\textwidth]{fig/ntu_logo.png}
 
-\uppercase{\textbf{\fypcode \\[0.3cm]\@title}}
+\vspace{1.1cm}
+{\Large\scshape Nanyang Technological University\par}
+{\large College of Computing and Data Science\par}
 
 \vfill
+\rule{\textwidth}{0.6pt}\par
+\vspace{0.25cm}
+{\large\bfseries \fypcode\par}
+\vspace{0.15cm}
+{\Huge\bfseries \@title\par}
+\vspace{0.25cm}
+\rule{\textwidth}{0.6pt}\par
 
+\vfill
 Submitted in Partial Fulfilment of the Requirements\\
-for the Degree of \degree\\
+for the Degree of\\
+\textbf{\degree}\\
 of the Nanyang Technological University
-\\[0.8cm]
+
+\vspace{0.8cm}
 by
-\\[0.8cm]
 
-\@author
-\\[2cm]
+\vspace{0.25cm}
+{\large\bfseries \@author\par}
+Matric: \matricnumber
 
-\end{center}
-
-College of Computing and Data Science\\
-\@date
+\vfill
+{\large Academic Year \academicyear\par}
+\vspace*{0.3cm}
+\end{spacing}
 \end{titlepage}
 \makeatother
